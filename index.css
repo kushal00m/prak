@@ -1,0 +1,51 @@
+body{
+    height: 100px;
+    width: 100px;
+    background-image: url(download.jpg);
+    
+}
+
+#head{
+    color: rgba(3, 73, 249, 0.749);
+  background-color: black;
+  height: 40px;
+  width: 200px;
+  border-radius: 190px;
+  text-align: center;
+  
+}
+.img1{
+    background-color: rgb(75, 23, 23);
+    
+}
+.p1{
+  color: aqua;
+}
+.btn{
+    border-radius: 100px;
+    background-color: antiquewhite;
+
+}
+.navigation {
+    background-size: cover;
+    display: flex;
+    align-items: center;     /* center items vertically */
+    justify-content: center; /* center items horizontally */
+    gap: 40px;
+
+    background-color: aquamarine;
+    color: rgb(200, 21, 21);
+    background-position: center;
+
+    width: 900px;
+    height: 50px;
+    border-radius: 40px;
+
+    list-style: none;     /* remove bullets */
+    margin: 20px auto;    /* center the nav */
+    padding: 0;
+}
+.footer{
+background-color: black;
+width: 100px;
+}
